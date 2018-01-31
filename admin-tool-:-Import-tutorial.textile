@@ -20,15 +20,15 @@ We will import this two files in order to get this graph
 # Create nodes with label "Domain" from expertises.csv
 !https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/importTuto_1.PNG!
 
-#  Create nodes with label "Subdomain" from expertises.csv
+##  Create nodes with label "Subdomain" from expertises.csv
 !https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/importTuto_2.PNG!
 
-# Create relation SubDomain->Domain from expertises.csv
+### Create relation SubDomain->Domain from expertises.csv
 !https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/importTuto_3.PNG!
 
-#  Create nodes with label "Expert" from expert.csv
+####  Create nodes with label "Expert" from expert.csv
 !https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/importTuto_4.PNG!
 
-# Create relation SubDomain->Domain from expertises.csv
+##### Create relation SubDomain->Domain from expertises.csv
 !https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/importTuto_5.PNG!
 
