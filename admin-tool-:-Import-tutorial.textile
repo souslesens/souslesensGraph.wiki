@@ -1,14 +1,12 @@
 let's take two files : Expert and Expertise
 <pre><code>
 Experts.csv
-
 Names;Skills
 Jim;cooking
 John;driving</code></pre>
 
 <pre><code>
 Expertise.csv
-
 Domains;Subdomains
 home;driving
 home;cooking
@@ -33,3 +31,5 @@ this informations tells souslesensImport that it has to map the property SubDoma
 </code></pre>
 !https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/importTuto_5.PNG!
 
+
+That'is it !!
