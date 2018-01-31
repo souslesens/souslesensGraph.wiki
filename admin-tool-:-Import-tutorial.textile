@@ -1,0 +1,15 @@
+let's take two files : Expert and Expertise
+<pre><code>
+Experts.csv
+Name;knows;
+Jim;cooking;
+John;driving;</code></pre>
+
+<pre><code>
+Expertise.csv
+Domains;Subdomains;
+home;driving;
+hom;cooking;
+</code></pre>
+
+We will import this two files in order to get this graph
