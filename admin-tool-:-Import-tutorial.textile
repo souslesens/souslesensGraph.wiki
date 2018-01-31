@@ -15,6 +15,9 @@ home;cooking
 We will import this two files in order to get this graph
 !https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/importTuto_0.PNG!
 
+It is important to unserstand that nodes have to be imported before relations because to create relations we use a Cypher request with the pattern: <pre><code>MATCH (a:<<Label1>>), (b:<<Label2>>}) where a.xxx=x and b.yyy=y 
+CREATE (a)-[:<<relType>>]->(b)</code></pre>
+
 # Create nodes with label "Domain" from expertises.csv
 !https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/importTuto_1.PNG!
 # Create nodes with label "Subdomain" from expertises.csv
