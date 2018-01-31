@@ -19,16 +19,17 @@ We will import this two files in order to get this graph
 
 # Create nodes with label "Domain" from expertises.csv
 !https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/importTuto_1.PNG!
-
-##  Create nodes with label "Subdomain" from expertises.csv
+# Create nodes with label "Subdomain" from expertises.csv
 !https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/importTuto_2.PNG!
-
-### Create relation SubDomain->Domain from expertises.csv
+# Create relation SubDomain->Domain from expertises.csv
 !https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/importTuto_3.PNG!
-
-####  Create nodes with label "Expert" from expert.csv
+# Create nodes with label "Expert" from expert.csv
 !https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/importTuto_4.PNG!
+# Create relation SubDomain->Domain from expertises.csv
+<pre><code>
+In this import, it is important to notice the Neo key label with value "SubDomains".
+this informations tells souslesensImport that it has to map the property SubDomains of the already imported nodes with label SubDomain to the field Skills in the experts.csv file
 
-##### Create relation SubDomain->Domain from expertises.csv
+</code></pre>
 !https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/importTuto_5.PNG!
 
