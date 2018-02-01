@@ -1,4 +1,5 @@
 Il existe deux alternatives à la [recherche simple](https://github.com/souslesens/graph/wiki/Find) : 
+
 ![](https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/Advanced%20search%20and%20all.JPG)
 
 * l'affichage de la totalité du graphe en cliquant sur le bouton 'All'
