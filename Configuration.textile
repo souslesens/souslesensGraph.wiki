@@ -9,7 +9,7 @@ Un schema  est généré (déduit) automatiquement  par souslesens à la premiè
 * définir de nouveaux noeuds, propriétés, relations
 * ajouter des icones ou définir la couleur des labels
 * mapper la propriété "defautNodeNameProperty" de l'ensemble du graphe ou de chaque label de noeud (ajout de l'attribut isName:true à une propriété)
- 
+ * ...
 
 
 !https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/schemaConfig_1.PNG!
