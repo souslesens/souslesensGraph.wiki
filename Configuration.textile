@@ -8,7 +8,7 @@ Le schema facilite la navigation dans le graphe et permet de gérer la saisie de
 Un schema  est généré (déduit) automatiquement  par souslesens à la première connexion  par analyse de la structure du graphe. il peut être modifié/adapté pour
 * définir de nouveaux noeuds, propriétés, relations
 * ajouter des icones ou définir la couleur des labels
-* mapper la propriété "defautNodeNameProperty" de l'ensemble du graphe ou de chaque label de noeud
+* mapper la propriété "defautNodeNameProperty" de l'ensemble du graphe ou de chaque label de noeud (ajout de l'attribut isName:true à une propriété)
 
 !https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/schemaConfig_1.PNG!
 
