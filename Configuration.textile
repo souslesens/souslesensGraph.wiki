@@ -1,0 +1,52 @@
+ Dans la base de graphe il y a
+* des noeuds avec des propriétés et des labels
+* de relations avec des propriétés et des types
+
+Pour manipuler ces données Souslesens utilise un "schema" qui est le modèle sémantique du graphe. Ce modèle est évolutif et très souple à la différence d'un modèle de SGBD. 
+Le schema facilite la navigation dans le graphe et permet de gérer la saisie de données dans le graphe en respectant une structure définie
+
+Un schema  est généré (déduit) automatiquement  par souslesens à la première connexion  par analyse de la structure du graphe. il peut être modifié/adapté pour
+* définir de nouveaux noeuds, propriétés, relations
+* ajouter des icones ou définir la couleur des labels
+* mapper la propriété "defautNodeNameProperty" de l'ensemble du graphe ou de chaque label de noeud
+
+La structure du schema est définie comme suit
+<pre><code>
+     {
+        "defaultNodeNameProperty": "name",
+        "labels": {
+           "name":"",
+           "isName":true**
+           "color":"",
+           "icon":""},
+        "relations": {
+          "relId": {
+            "startLabel": "",
+            "endLabel": "",
+            "properties": [],
+            "type": "relType"
+           },
+        },
+        "properties": {
+          "labelName" :{
+            "propertyName": {
+            "type": "text|num|date",
+            "cols": "80",
+            "rows": "6"
+          }
+         }
+       },
+        "fieldsSelectValues": {
+       "propertyName": {
+          "type": [
+            "value1",
+            "value2",
+             etc...
+          ],
+
+       }
+    }
+
+</code></pre>
+ 
+
