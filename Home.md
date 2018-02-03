@@ -2,7 +2,7 @@ Bienvenue !
 
 SouslesensGraph permet de valoriser rapidement et simplement les données d'une base de données Graphes, [Neo4j](https://neo4j.com/)
 
-[**Introduction**](https://github.com/souslesens/souslessensGraph/wiki/Introduction)
+[**Introduction**](https://github.com/souslesens/souslesensGraph/wiki/Introduction)
 
 [**Configuration**](https://github.com/souslesens/souslesensGraph/wiki/Configuration)
 
