@@ -4,7 +4,7 @@ SouslesensGraph permet de valoriser rapidement et simplement les données d'une 
 
 [**Introduction**](https://github.com/souslesens/souslessensGraph/wiki/Introduction)
 
-[**Configuration**](https://github.com/souslesens/souslessensGraph/wiki/Configuration)
+[**Configuration**](https://github.com/souslesens/souslesensGraph/wiki/Configuration)
 
 [**Utilisation**](https://github.com/souslesens/souslessensGraph/wiki/Utilisation)
 
