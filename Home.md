@@ -6,7 +6,7 @@ SouslesensGraph permet de valoriser rapidement et simplement les données d'une 
 
 [**Configuration**](https://github.com/souslesens/souslesensGraph/wiki/Configuration)
 
-[**Utilisation**](https://github.com/souslesens/souslessensGraph/wiki/Utilisation)
+[**Utilisation**](https://github.com/souslesens/souslesensGraph/wiki/Utilisation)
 
 ![](https://github.com/souslesens/souslessensGraph/blob/master/Home.PNG)
 ![](https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/Home.PNG)
