@@ -2,7 +2,7 @@
 
 * [**Find**](https://github.com/souslesens/souslesensGraph/wiki/Find) : Rechercher un noeud, une relation ou le chemin le plus court entre deux noeuds. Celà vous permet de trouver rapidement un noeud, par son titre, par sa description, de naviguer de proche en proche d'un noeud à l'autre et beaucoup d'autres choses :)
 * [**Filter**](https://github.com/souslesens/souslesensGraph/wiki/Filter) : Afficher les informations avec certaines restrictions (type de noeud, contenu, etc). Utile lorsque vous voulez cibler un sous-ensemble des résultats de la recherche
-* [**Highlight**](https://github.com/souslesens/qouqlesensGraph/wiki/Highlight) : Mettre en évidence les noeuds répondant à certaines conditions. Indispensable pour analyser un graphe en profondeur et identifier au premier coup d'oeil les groupes de noeuds d'intérêt dans un graphe touffu !
+* [**Highlight**](https://github.com/souslesens/souslesensGraph/wiki/Highlight) : Mettre en évidence les nœuds répondant à certaines conditions. Indispensable pour analyser un graphe en profondeur et identifier au premier coup d’œil les groupes de nœuds d'intérêt dans un graphe touffu !
 
 # Rappel des pré-requis
 * Une base Neo4j active
