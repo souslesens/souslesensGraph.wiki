@@ -1,9 +1,9 @@
 
-Sur le graphe résultant de la recherche, vous pouvez exercer un filtre. L'objectif est de ne faire apparaître que certains nœuds et relations, si le graphe était encore trop touffu par exemple.
+Sur le graphe résultant de la recherche, vous pouvez exercer un filtre. L'objectif est de ne faire apparaître que certains nœuds et relations, si le graphe était encore trop touffu par exemple. Ainsi l'onglet Filter n'est actif que lorsqu'un graphe résultat est déjà disponible, via la commande Find
 
-Pour ce faire, vous avez plusieurs moyens d'appliquer des conditions. Vous pouvez ainsi
+Pour appliquer ce filtre, vous avez plusieurs moyens. Vous pouvez ainsi
 
-* réduire le graphe à un des labels concernés par le graphe. Dans cet exemple le label Oeuvre est choisi pour figurer seul dans le graphe. Le graphe résultat de la recherche sera donc réduit aux seuls noeuds ayant le label Oeuvre.
+* réduire le graphe à un des labels concernés par le graphe. Dans cet exemple le label Oeuvre est choisi pour figurer seul dans le graphe. En cliquant sur le bouton Apply, le graphe résultat de la recherche sera donc réduit aux seuls noeuds ayant le label Oeuvre.
 
 ![](https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/Filter%20-%20Menu%201.JPG)
 
