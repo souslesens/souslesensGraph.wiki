@@ -17,3 +17,5 @@ Pour appliquer ce filtre, vous avez plusieurs moyens. Vous pouvez ainsi
 ![](https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/Filter%20-%20Menu%204%20-%20Op%C3%A9rateur%20li%C3%A9%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20choisie.JPG)
 
 * Enfin vous pouvez aussi directement rentrer une condition sur une propriété portant sur l'ensemble du graphe, sans passer par les étapes précédentes.
+
+![](https://github.com/souslesens/souslesensGraph/blob/master/imagesWiki/FR/Filter%20-%20Menu%205%20-%20Valeur%20sans%20label.JPG)
