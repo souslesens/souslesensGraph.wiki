@@ -10,7 +10,7 @@ To run Souslesens you need to have  [Node.js](https://nodejs.org/en/) and  [Neo4
       
 # Installation
   
-1. download Souslesesens, unzip it and rename it as you want.
+1. download Souslesesens, [here](https://github.com/claudefauconnet/souslesens) ,unzip it and rename it as you want  or clone with git.
 2. install  Node.js dependencies:
  -open a command line and move to the root directory of toutlesens where the package.json file is located.
  -run command : **npm install --save**
